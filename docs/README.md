@@ -28,6 +28,24 @@ Search and filter the grid by type *and* by source, click a model to view it in
   `<name>/meshes/*.glb`, and `<name>/frames.json` (grasp/attention frames).
   `<name>/collection.txt` names the model set a package came from; packages
   without one are jskeus'
+- `walk/` — legged robots of the gallery walking in the browser (see below)
+
+## Walking robots
+
+`walk/` simulates 14 four-legged and 70 two-legged robots of the gallery with
+MuJoCo WASM (CDN, no build step). Drive them with sliders, keys (W/S, A/D, Q/E)
+or, on phones, thumb pads. Deep link: `walk/?m=<name>`.
+
+- `walk/data/robots.json` — robots, their policy and test results
+- `walk/data/<name>.json` — physics model (MJCF) and constants of one robot
+- `walk/data/policy_*.bin` — network weights, little-endian float16, mostly
+  shared between robots
+- `walk/c/` — C99 code to run a policy outside the browser; *Download for C*
+  packs it with the weights and constants of the robot on screen
+
+The policies come from reinforcement learning in simulation, on a flat floor
+only, and were never tried on a real robot. The training code is not in this
+repository, so `make_gallery_site.py` does not regenerate `walk/data`.
 
 ## Run locally
 
@@ -50,6 +68,7 @@ adds the browser converter, built from `web/`, alongside it:
 | URL | built from |
 | --- | ---------- |
 | `https://iory.github.io/urdfeus/` | `docs/` — this gallery |
+| `https://iory.github.io/urdfeus/walk/` | `docs/walk/` — walking robots |
 | `https://iory.github.io/urdfeus/convert/` | `web/` — URDF to EusLisp in the browser |
 
 The gallery itself stays a committed, build-free static site (Draco-compressed
