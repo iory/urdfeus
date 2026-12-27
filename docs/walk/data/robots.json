@@ -1,0 +1,3041 @@
+{
+ "policies": {
+  "biped": {
+   "file": "policy_biped.bin",
+   "layers": [
+    [
+     1024,
+     250
+    ],
+    [
+     512,
+     1024
+    ],
+    [
+     256,
+     512
+    ],
+    [
+     12,
+     256
+    ]
+   ]
+  },
+  "quad_sprawl1": {
+   "file": "policy_quad_sprawl1.bin",
+   "layers": [
+    [
+     1024,
+     260
+    ],
+    [
+     512,
+     1024
+    ],
+    [
+     256,
+     512
+    ],
+    [
+     12,
+     256
+    ]
+   ]
+  },
+  "quad_tamaii": {
+   "file": "policy_quad_tamaii.bin",
+   "layers": [
+    [
+     1024,
+     260
+    ],
+    [
+     512,
+     1024
+    ],
+    [
+     256,
+     512
+    ],
+    [
+     12,
+     256
+    ]
+   ]
+  },
+  "quad_base2": {
+   "file": "policy_quad_base2.bin",
+   "layers": [
+    [
+     1024,
+     260
+    ],
+    [
+     512,
+     1024
+    ],
+    [
+     256,
+     512
+    ],
+    [
+     12,
+     256
+    ]
+   ]
+  },
+  "quad_kxrl4b2sn": {
+   "file": "policy_quad_kxrl4b2sn.bin",
+   "layers": [
+    [
+     1024,
+     260
+    ],
+    [
+     512,
+     1024
+    ],
+    [
+     256,
+     512
+    ],
+    [
+     12,
+     256
+    ]
+   ]
+  },
+  "quad_kxrl4c": {
+   "file": "policy_quad_kxrl4c.bin",
+   "layers": [
+    [
+     1024,
+     260
+    ],
+    [
+     512,
+     1024
+    ],
+    [
+     256,
+     512
+    ],
+    [
+     12,
+     256
+    ]
+   ]
+  },
+  "quad_kxrl4t": {
+   "file": "policy_quad_kxrl4t.bin",
+   "layers": [
+    [
+     1024,
+     260
+    ],
+    [
+     512,
+     1024
+    ],
+    [
+     256,
+     512
+    ],
+    [
+     12,
+     256
+    ]
+   ]
+  },
+  "quad_kxrl4c2": {
+   "file": "policy_quad_kxrl4c2.bin",
+   "layers": [
+    [
+     1024,
+     260
+    ],
+    [
+     512,
+     1024
+    ],
+    [
+     256,
+     512
+    ],
+    [
+     12,
+     256
+    ]
+   ]
+  },
+  "quad_kxrkamakiri": {
+   "file": "policy_quad_kxrkamakiri.bin",
+   "layers": [
+    [
+     1024,
+     260
+    ],
+    [
+     512,
+     1024
+    ],
+    [
+     256,
+     512
+    ],
+    [
+     12,
+     256
+    ]
+   ]
+  },
+  "biped_own": {
+   "file": "policy_biped_own.bin",
+   "layers": [
+    [
+     1024,
+     250
+    ],
+    [
+     512,
+     1024
+    ],
+    [
+     256,
+     512
+    ],
+    [
+     12,
+     256
+    ]
+   ]
+  }
+ },
+ "robots": {
+  "akira_robot": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 8,
+   "mass": 1.09,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.04946482775175234,
+    "worst": 0.11543931304842481,
+    "yaw": null,
+    "slip": 0.032506007660479674,
+    "duty_low": 0.5640732265446224,
+    "duty_high": 0.5675057208237986,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.04711792287349488,
+    "worst": 0.11263305971982081,
+    "yaw": null,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "akira2_robot": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 8,
+   "mass": 1.09,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.04946482775175234,
+    "worst": 0.11543931304842481,
+    "yaw": null,
+    "slip": 0.032506007660479674,
+    "duty_low": 0.5640732265446224,
+    "duty_high": 0.5675057208237986,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.04711792287349488,
+    "worst": 0.11263305971982081,
+    "yaw": null,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "akira3_robot": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 8,
+   "mass": 1.09,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.04946482775175234,
+    "worst": 0.11543931304842481,
+    "yaw": null,
+    "slip": 0.032506007660479674,
+    "duty_low": 0.5640732265446224,
+    "duty_high": 0.5675057208237986,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.04711792287349488,
+    "worst": 0.11263305971982081,
+    "yaw": null,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "ape_robot": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 6,
+   "mass": 1.36,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.08799547651165368,
+    "worst": 0.1935914991957809,
+    "yaw": null,
+    "slip": 0.06285767618541417,
+    "duty_low": 0.5308924485125858,
+    "duty_high": 0.5446224256292906,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.08710215523746433,
+    "worst": 0.19629624108459434,
+    "yaw": null,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "ape3_robot": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 6,
+   "mass": 1.91,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.08765967808912742,
+    "worst": 0.1890500939769474,
+    "yaw": null,
+    "slip": 0.05695811359864386,
+    "duty_low": 0.5446224256292906,
+    "duty_high": 0.5560640732265446,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.09166274971949223,
+    "worst": 0.1935145540589382,
+    "yaw": null,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "chibikaz_robot": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 8,
+   "mass": 0.64,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.07679525150288583,
+    "worst": 0.2595482316048333,
+    "yaw": null,
+    "slip": 0.06124590340293297,
+    "duty_low": 0.5617848970251716,
+    "duty_high": 0.5766590389016019,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.08148003995058287,
+    "worst": 0.2424820639353254,
+    "yaw": null,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "darwin": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 12,
+   "mass": 2.93,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.05397199240558628,
+    "worst": 0.1301003526558891,
+    "yaw": 0.18747609056931225,
+    "slip": 0.026689517586152175,
+    "duty_low": 0.5491990846681922,
+    "duty_high": 0.5537757437070938,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.055928148040467245,
+    "worst": 0.13414139620901175,
+    "yaw": 0.1845007437036946,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "h6_robot": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 12,
+   "mass": 46.63,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.034631223038478286,
+    "worst": 0.11671018308876993,
+    "yaw": 0.21559738654881377,
+    "slip": 0.01249551034746765,
+    "duty_low": 0.5491990846681922,
+    "duty_high": 0.5537757437070938,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.03309643819659348,
+    "worst": 0.11335747754170465,
+    "yaw": 0.21543402707551618,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "h7_robot": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 12,
+   "mass": 48.78,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.040755635143868735,
+    "worst": 0.1032168046000878,
+    "yaw": 0.26505473531118284,
+    "slip": 0.011577228164665831,
+    "duty_low": 0.5240274599542334,
+    "duty_high": 0.5240274599542334,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.04073433551163959,
+    "worst": 0.09288702054435108,
+    "yaw": 0.265634823315522,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "hanzou_robot": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 8,
+   "mass": 1.25,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.041392433954859004,
+    "worst": 0.11812937061621946,
+    "yaw": null,
+    "slip": 0.03415013936136377,
+    "duty_low": 0.5537757437070938,
+    "duty_high": 0.5594965675057209,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.03973762807567876,
+    "worst": 0.11654026843380652,
+    "yaw": null,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "hanzous_robot": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 8,
+   "mass": 2.04,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.04736958409115728,
+    "worst": 0.1072331652187967,
+    "yaw": null,
+    "slip": 0.029869092686265003,
+    "duty_low": 0.5423340961098398,
+    "duty_high": 0.5491990846681922,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.0476791954462754,
+    "worst": 0.1064048434298858,
+    "yaw": null,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "human_robot": {
+   "kind": "biped",
+   "policy": "biped_own",
+   "joints": 12,
+   "mass": 150.85,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.07196114295174451,
+    "worst": 0.12167429955201965,
+    "yaw": 0.09279496940338419,
+    "slip": 0.11715329714185671,
+    "duty_low": 0.5469107551487414,
+    "duty_high": 0.5612128146453089,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.07138261603140125,
+    "worst": 0.12441002353043609,
+    "yaw": 0.08929381874900325,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "igoid_robot": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 12,
+   "mass": 4.72,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.0652246184451019,
+    "worst": 0.1306476167617845,
+    "yaw": 0.11118462332320209,
+    "slip": 0.020341296232164654,
+    "duty_low": 0.5503432494279177,
+    "duty_high": 0.5537757437070938,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.0618383750730546,
+    "worst": 0.13051868852357898,
+    "yaw": 0.10980779370760133,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "igoid2_robot": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 12,
+   "mass": 4.7,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.06416389710717996,
+    "worst": 0.12957061194854122,
+    "yaw": 0.11125775396404719,
+    "slip": 0.019507656137433396,
+    "duty_low": 0.5491990846681922,
+    "duty_high": 0.5537757437070938,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.06088133346717553,
+    "worst": 0.12883622042023027,
+    "yaw": 0.1095401037607278,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "igoid3_robot": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 12,
+   "mass": 5.12,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.06541822796746105,
+    "worst": 0.13342020944820088,
+    "yaw": 0.11275408069571854,
+    "slip": 0.020151509723067344,
+    "duty_low": 0.5491990846681922,
+    "duty_high": 0.55720823798627,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.062032514314698015,
+    "worst": 0.13217322164939171,
+    "yaw": 0.11031919449120761,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "ikuo_haru_robot": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 10,
+   "mass": 3.19,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.07716424292453283,
+    "worst": 0.14499901403638812,
+    "yaw": 0.06341239660638977,
+    "slip": 0.13522051088226106,
+    "duty_low": 0.4736842105263158,
+    "duty_high": 0.6006864988558352,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.09294983548480173,
+    "worst": 0.2250940729078581,
+    "yaw": 0.09008576523012254,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "kaz_robot": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 8,
+   "mass": 1.3,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.03659406652191158,
+    "worst": 0.09559225634587619,
+    "yaw": null,
+    "slip": 0.025504742671372257,
+    "duty_low": 0.5583524027459954,
+    "duty_high": 0.5594965675057209,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.034189133272616336,
+    "worst": 0.09588782351819862,
+    "yaw": null,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "kaz2_robot": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 10,
+   "mass": 1.47,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.040355015642257804,
+    "worst": 0.11275504129936531,
+    "yaw": 0.040810538108992364,
+    "slip": 0.043331396585926024,
+    "duty_low": 0.5594965675057209,
+    "duty_high": 0.5675057208237986,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.0394347861896741,
+    "worst": 0.11377201610605595,
+    "yaw": 0.038725735176832386,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "kaz3_robot": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 12,
+   "mass": 1.73,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.04392564993476895,
+    "worst": 0.11102099834500309,
+    "yaw": 0.01321529419447889,
+    "slip": 0.03066283238527294,
+    "duty_low": 0.5675057208237986,
+    "duty_high": 0.5709382151029748,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.03895904903289029,
+    "worst": 0.1104849591377409,
+    "yaw": 0.00519127732221338,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "khr3": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 10,
+   "mass": 1.49,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.036220919879153934,
+    "worst": 0.1012011928675828,
+    "yaw": null,
+    "slip": 0.01696681218038807,
+    "duty_low": 0.5503432494279177,
+    "duty_high": 0.5652173913043478,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.034799095342460076,
+    "worst": 0.09940792105459359,
+    "yaw": null,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "khranzaifly": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 10,
+   "mass": 3.21,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.042585083852499,
+    "worst": 0.11059192150675679,
+    "yaw": null,
+    "slip": 0.044741574054325356,
+    "duty_low": 0.5823798627002288,
+    "duty_high": 0.5892448512585813,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.042456275255177686,
+    "worst": 0.11609397756376175,
+    "yaw": null,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "khranzaifly5": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 10,
+   "mass": 2.86,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.041292331959937416,
+    "worst": 0.10124849479666387,
+    "yaw": null,
+    "slip": 0.04100351431764254,
+    "duty_low": 0.5789473684210527,
+    "duty_high": 0.5835240274599542,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.04020275905118131,
+    "worst": 0.09969270393511408,
+    "yaw": null,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "khrh2ganzaiflys": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 10,
+   "mass": 3.03,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.03632867663211076,
+    "worst": 0.11055413233024804,
+    "yaw": null,
+    "slip": 0.03846745877098155,
+    "duty_low": 0.5766590389016019,
+    "duty_high": 0.5823798627002288,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.03553150808248083,
+    "worst": 0.10760383286691527,
+    "yaw": null,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "khrl5a3h2": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 10,
+   "mass": 1.66,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.040658378387519636,
+    "worst": 0.11092418878354876,
+    "yaw": null,
+    "slip": 0.017529871580937502,
+    "duty_low": 0.5594965675057209,
+    "duty_high": 0.5617848970251715,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.03865639684550725,
+    "worst": 0.10887477620188671,
+    "yaw": null,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "khrl5a3h2g": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 10,
+   "mass": 1.76,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.03770555867355586,
+    "worst": 0.10541626202266235,
+    "yaw": null,
+    "slip": 0.01604725529223617,
+    "duty_low": 0.5594965675057209,
+    "duty_high": 0.5594965675057209,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.03562174137826234,
+    "worst": 0.10431262071461506,
+    "yaw": null,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "khrl5a3h2wg": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 10,
+   "mass": 1.86,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.03382112899656105,
+    "worst": 0.09977148727354242,
+    "yaw": null,
+    "slip": 0.01597752324154099,
+    "duty_low": 0.5606407322654462,
+    "duty_high": 0.5617848970251715,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.03201874864599672,
+    "worst": 0.09744354784824594,
+    "yaw": null,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "khrl5a4h2g": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 10,
+   "mass": 1.75,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.03657754185119875,
+    "worst": 0.10270860246907171,
+    "yaw": null,
+    "slip": 0.015684940542118376,
+    "duty_low": 0.5606407322654462,
+    "duty_high": 0.5617848970251715,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.035270641946249084,
+    "worst": 0.10154976820693921,
+    "yaw": null,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "khrl5a4h2wg": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 10,
+   "mass": 1.85,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.03270366797891687,
+    "worst": 0.0965040914048337,
+    "yaw": null,
+    "slip": 0.015811992388902046,
+    "duty_low": 0.5594965675057209,
+    "duty_high": 0.5617848970251715,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.030928835296982204,
+    "worst": 0.09428195263469738,
+    "yaw": null,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "khrl6a3h2": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 12,
+   "mass": 1.75,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.03934957844370064,
+    "worst": 0.10860558600508952,
+    "yaw": 0.023927281614272926,
+    "slip": 0.017090183079599114,
+    "duty_low": 0.5491990846681922,
+    "duty_high": 0.5652173913043479,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.03730373392266732,
+    "worst": 0.10533582101515868,
+    "yaw": 0.025389915282540886,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "khrl6a3h2g": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 12,
+   "mass": 1.75,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.04125622295743057,
+    "worst": 0.11261421539576207,
+    "yaw": 0.02428610358429163,
+    "slip": 0.01718150571779967,
+    "duty_low": 0.5491990846681922,
+    "duty_high": 0.5663615560640732,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.03951112306360027,
+    "worst": 0.11029262901562147,
+    "yaw": 0.025924180802247752,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "khrl6a3h2wg": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 12,
+   "mass": 1.85,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.04069481368966043,
+    "worst": 0.10484069551903177,
+    "yaw": 0.013373607081661004,
+    "slip": 0.01790340808616863,
+    "duty_low": 0.5537757437070938,
+    "duty_high": 0.5663615560640732,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.03891434346514684,
+    "worst": 0.10250480530131471,
+    "yaw": 0.014948234534198359,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "khrl6a4h2": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 12,
+   "mass": 1.73,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.03603119474198586,
+    "worst": 0.10422949307614571,
+    "yaw": 0.02375027004498493,
+    "slip": 0.01645759798034458,
+    "duty_low": 0.5491990846681922,
+    "duty_high": 0.5617848970251715,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.033850058009644954,
+    "worst": 0.10145676807981714,
+    "yaw": 0.027351024093468145,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "khrl6a4h2g": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 12,
+   "mass": 1.74,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.03778376758264546,
+    "worst": 0.10816900512233685,
+    "yaw": 0.02447038065133407,
+    "slip": 0.017060251353900647,
+    "duty_low": 0.5537757437070938,
+    "duty_high": 0.5594965675057209,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.0360310555695729,
+    "worst": 0.10602924624253046,
+    "yaw": 0.026509375306726368,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "khrl6a4h2wg": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 12,
+   "mass": 1.84,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.03694666028860284,
+    "worst": 0.0991735682300316,
+    "yaw": 0.013969139689856847,
+    "slip": 0.017202569929392293,
+    "duty_low": 0.551487414187643,
+    "duty_high": 0.5617848970251715,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.03480457188486533,
+    "worst": 0.09739777802040162,
+    "yaw": 0.016378785315485738,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "khrt1l5a3h2g": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 10,
+   "mass": 2.12,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.04315639233564498,
+    "worst": 0.1175730651790069,
+    "yaw": null,
+    "slip": 0.021306626849151647,
+    "duty_low": 0.5663615560640731,
+    "duty_high": 0.5663615560640732,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.04138904905398621,
+    "worst": 0.11679126139786662,
+    "yaw": null,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "khrt1l5a3h2wg": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 10,
+   "mass": 2.22,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.03654894554264621,
+    "worst": 0.10618136607335485,
+    "yaw": null,
+    "slip": 0.019446601378254866,
+    "duty_low": 0.5640732265446224,
+    "duty_high": 0.5652173913043479,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.03620473018740372,
+    "worst": 0.10379063239356236,
+    "yaw": null,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "khrt1l5a4h2g": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 10,
+   "mass": 2.11,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.04187519657624215,
+    "worst": 0.11551744797393372,
+    "yaw": null,
+    "slip": 0.0210966591112511,
+    "duty_low": 0.5663615560640731,
+    "duty_high": 0.5663615560640732,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.03935721109018695,
+    "worst": 0.11422442043094014,
+    "yaw": null,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "khrt1l5a4h2wg": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 10,
+   "mass": 2.21,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.035582064637539185,
+    "worst": 0.10418442207591047,
+    "yaw": null,
+    "slip": 0.018859207146123227,
+    "duty_low": 0.5640732265446224,
+    "duty_high": 0.5640732265446224,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.03486254276294946,
+    "worst": 0.1021323507948933,
+    "yaw": null,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "khrt1l6a3h2": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 12,
+   "mass": 1.74,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.04052263074375502,
+    "worst": 0.11082469049934168,
+    "yaw": 0.02278072614215306,
+    "slip": 0.016937574559045054,
+    "duty_low": 0.5491990846681922,
+    "duty_high": 0.562929061784897,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.038572478402041074,
+    "worst": 0.10821658764454473,
+    "yaw": 0.024567321679648813,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "khrt1l6a3h2g": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 12,
+   "mass": 1.75,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.042695700830410244,
+    "worst": 0.1152116345635866,
+    "yaw": 0.022998863542913597,
+    "slip": 0.017427362272191584,
+    "duty_low": 0.5491990846681922,
+    "duty_high": 0.5652173913043479,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.04078080013680269,
+    "worst": 0.11277370283416946,
+    "yaw": 0.025303157940342512,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "khrt1l6a3h2m": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 12,
+   "mass": 1.7,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.04014266309846131,
+    "worst": 0.11085013937765961,
+    "yaw": 0.026221473329124986,
+    "slip": 0.016875799315195034,
+    "duty_low": 0.5491990846681922,
+    "duty_high": 0.5652173913043479,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.037968374083412484,
+    "worst": 0.10850656331323322,
+    "yaw": 0.027861421694540076,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "khrt1l6a3h2wg": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 12,
+   "mass": 1.85,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.04214687928381671,
+    "worst": 0.10807803819279854,
+    "yaw": 0.012935943099740853,
+    "slip": 0.017612845320098575,
+    "duty_low": 0.5537757437070938,
+    "duty_high": 0.5663615560640732,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.04007330535589077,
+    "worst": 0.10538455809144193,
+    "yaw": 0.014458023322840668,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "khrt1l6a4h2g": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 12,
+   "mass": 1.73,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.039234039299786076,
+    "worst": 0.11047997833908564,
+    "yaw": 0.024201173253235567,
+    "slip": 0.017674687268583865,
+    "duty_low": 0.5503432494279177,
+    "duty_high": 0.5675057208237986,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.036984907709392265,
+    "worst": 0.1072722660455412,
+    "yaw": 0.026054253029847152,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "khrt1l6a4h2wg": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 12,
+   "mass": 1.83,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.03795484472338916,
+    "worst": 0.10237087478579521,
+    "yaw": 0.013698095295811133,
+    "slip": 0.017123465809166072,
+    "duty_low": 0.5503432494279177,
+    "duty_high": 0.5617848970251715,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.03571019345221836,
+    "worst": 0.09968259850853588,
+    "yaw": 0.014910777014162843,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "kuma_robot": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 8,
+   "mass": 3.5,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.048951907579298064,
+    "worst": 0.14631707875298913,
+    "yaw": null,
+    "slip": 0.03534736354599031,
+    "duty_low": 0.5389016018306636,
+    "duty_high": 0.5526315789473684,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.05437387994519305,
+    "worst": 0.14479578682613672,
+    "yaw": null,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "kxrl2g": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 10,
+   "mass": 1.42,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.04590607591198431,
+    "worst": 0.11459096027661997,
+    "yaw": null,
+    "slip": 0.023892052975132208,
+    "duty_low": 0.5560640732265446,
+    "duty_high": 0.5675057208237986,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.04588768682448063,
+    "worst": 0.1155250748244522,
+    "yaw": null,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "kxrl2l5a4h2g": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 10,
+   "mass": 1.48,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.033690788696021504,
+    "worst": 0.10329163284648264,
+    "yaw": null,
+    "slip": 0.027044494130892133,
+    "duty_low": 0.55720823798627,
+    "duty_high": 0.5617848970251715,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.034006170874409394,
+    "worst": 0.10398264933900271,
+    "yaw": null,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "kxrl2l6a6h2m": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 12,
+   "mass": 1.74,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.03748568597209751,
+    "worst": 0.11165575304886088,
+    "yaw": 0.01223677078712265,
+    "slip": 0.021914380246512426,
+    "duty_low": 0.5491990846681922,
+    "duty_high": 0.562929061784897,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.03694723542321568,
+    "worst": 0.11086724827583949,
+    "yaw": 0.011347202398766892,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "kxrl2l6a7h2": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 12,
+   "mass": 1.83,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.04309757258129357,
+    "worst": 0.0981645597939331,
+    "yaw": 0.014435745703248128,
+    "slip": 0.02434324391042312,
+    "duty_low": 0.5583524027459954,
+    "duty_high": 0.5583524027459954,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.04243309438748486,
+    "worst": 0.0974011240756679,
+    "yaw": 0.016429013141914528,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "kxrl2l7a7w": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 12,
+   "mass": 1.9,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.04757410999641954,
+    "worst": 0.09136030724577254,
+    "yaw": 0.03209276565455454,
+    "slip": 0.044680915363138514,
+    "duty_low": 0.5320366132723112,
+    "duty_high": 0.5366132723112128,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.048332947724665176,
+    "worst": 0.0955094748840305,
+    "yaw": 0.04149274607555625,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "kxrl2makabe": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 12,
+   "mass": 2.14,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.04654927976876558,
+    "worst": 0.11449409130153611,
+    "yaw": 0.09262157564902666,
+    "slip": 0.05460190592828433,
+    "duty_low": 0.5366132723112128,
+    "duty_high": 0.5446224256292906,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.0470700498586247,
+    "worst": 0.11457517195257332,
+    "yaw": 0.09414771300373234,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "kxrl2makabelc": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 12,
+   "mass": 2,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.03941041481516978,
+    "worst": 0.09797589745761409,
+    "yaw": 0.06260496980692842,
+    "slip": 0.06418077700303332,
+    "duty_low": 0.5560640732265446,
+    "duty_high": 0.5606407322654462,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.037460632660376664,
+    "worst": 0.09468681002110006,
+    "yaw": 0.06710946929056827,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "kxrl2makabelcw": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 12,
+   "mass": 2.11,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.04862450780678944,
+    "worst": 0.12124583872316963,
+    "yaw": 0.06730377811204548,
+    "slip": 0.06926197650483307,
+    "duty_low": 0.5549199084668193,
+    "duty_high": 0.5606407322654462,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.04417257603215113,
+    "worst": 0.11671631031152734,
+    "yaw": 0.06973319838666384,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "kxrl2makabels": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 12,
+   "mass": 2.1,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.07661749809393947,
+    "worst": 0.13922065681238094,
+    "yaw": 0.07423211614894518,
+    "slip": 0.06399526876858466,
+    "duty_low": 0.5537757437070938,
+    "duty_high": 0.562929061784897,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.07820628001505597,
+    "worst": 0.14059905647139948,
+    "yaw": 0.07795067950813159,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "kxrl2t2l6a7h2d405": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 12,
+   "mass": 1.88,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.03791428723911237,
+    "worst": 0.10036776680778403,
+    "yaw": 0.010636582541306198,
+    "slip": 0.023161862466568532,
+    "duty_low": 0.5537757437070938,
+    "duty_high": 0.5663615560640732,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.03642630557393867,
+    "worst": 0.09983951380201403,
+    "yaw": 0.011731638395295249,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "kxrl2t2l6a7h2yprb": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 12,
+   "mass": 1.95,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.039502143548665464,
+    "worst": 0.10634511938396504,
+    "yaw": 0.011135674301716839,
+    "slip": 0.022097179534762784,
+    "duty_low": 0.5549199084668193,
+    "duty_high": 0.568649885583524,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.03742971572865383,
+    "worst": 0.10502412853437498,
+    "yaw": 0.014199580880556728,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "kxrl2w2l5a4h2": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 10,
+   "mass": 1.68,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.03268294481205235,
+    "worst": 0.08565564409087281,
+    "yaw": null,
+    "slip": 0.030946467369011604,
+    "duty_low": 0.5503432494279177,
+    "duty_high": 0.5640732265446224,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.03167981961658726,
+    "worst": 0.08590481468833092,
+    "yaw": null,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "kxrl2w2l6a5h2": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 12,
+   "mass": 1.91,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.02987685601976929,
+    "worst": 0.08037590657666926,
+    "yaw": 0.0008884751638506571,
+    "slip": 0.02795317712188674,
+    "duty_low": 0.5549199084668193,
+    "duty_high": 0.55720823798627,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.02943507207640706,
+    "worst": 0.0809369582794321,
+    "yaw": 0.0015998592684219697,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "kxrl2w2l6a6h2": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 12,
+   "mass": 1.99,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.031103602394681795,
+    "worst": 0.09207859935987728,
+    "yaw": 0.021232474929371022,
+    "slip": 0.02301721927406915,
+    "duty_low": 0.5583524027459954,
+    "duty_high": 0.5606407322654462,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.03340292544814608,
+    "worst": 0.09525125316205059,
+    "yaw": 0.020519244972669236,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "kxrl2w2l6a7h2w": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 12,
+   "mass": 2.19,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.03872696863709409,
+    "worst": 0.09834142187549816,
+    "yaw": 0.008862964954250156,
+    "slip": 0.02893219674430946,
+    "duty_low": 0.551487414187643,
+    "duty_high": 0.5606407322654462,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.038096885212324086,
+    "worst": 0.09777715300523802,
+    "yaw": 0.008924692695297387,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "macket_robot": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 12,
+   "mass": 5.32,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.049662679645600415,
+    "worst": 0.1454102516456833,
+    "yaw": 0.3073769327168665,
+    "slip": 0.022918695832910785,
+    "duty_low": 0.5526315789473684,
+    "duty_high": 0.5537757437070938,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.05010651952848324,
+    "worst": 0.14588778851283915,
+    "yaw": 0.30828654692426516,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "macra_robot": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 12,
+   "mass": 6.68,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.03004941343617224,
+    "worst": 0.09288020938853811,
+    "yaw": 0.21008661816705795,
+    "slip": 0.01715978660561937,
+    "duty_low": 0.562929061784897,
+    "duty_high": 0.5709382151029748,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.03045147637698349,
+    "worst": 0.0935422433373845,
+    "yaw": 0.20965953667994125,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "miharu_robot": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 8,
+   "mass": 1.23,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.05210734164176378,
+    "worst": 0.11515041929455408,
+    "yaw": null,
+    "slip": 0.02951822216605604,
+    "duty_low": 0.5377574370709383,
+    "duty_high": 0.5537757437070938,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.05641737585153398,
+    "worst": 0.1202199676277511,
+    "yaw": null,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "millennium_robot": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 8,
+   "mass": 1.23,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.046922179506931554,
+    "worst": 0.1249839472091818,
+    "yaw": null,
+    "slip": 0.05092208409889575,
+    "duty_low": 0.5583524027459954,
+    "duty_high": 0.585812356979405,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.045813186542427255,
+    "worst": 0.11562367000625956,
+    "yaw": null,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "saizo_robot": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 8,
+   "mass": 2.5,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.06816214773055501,
+    "worst": 0.11284765203462468,
+    "yaw": null,
+    "slip": 0.027573622677552232,
+    "duty_low": 0.5274599542334095,
+    "duty_high": 0.5457665903890161,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.06925701434707941,
+    "worst": 0.11457662825226633,
+    "yaw": null,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "sample_robot": {
+   "kind": "biped",
+   "policy": "biped_own",
+   "joints": 12,
+   "mass": 20.92,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.058475320167750616,
+    "worst": 0.1355469591577015,
+    "yaw": 0.19303419333646285,
+    "slip": 0.03598232355390865,
+    "duty_low": 0.5652173913043478,
+    "duty_high": 0.568649885583524,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.08369736952894818,
+    "worst": 0.18301946746845746,
+    "yaw": 0.17348216065952873,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "sample_legged_robot": {
+   "kind": "biped",
+   "policy": "biped_own",
+   "joints": 12,
+   "mass": 34,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.0619061477554501,
+    "worst": 0.19396781184982798,
+    "yaw": 0.43705066982920476,
+    "slip": 0.039023931699796885,
+    "duty_low": 0.5354691075514875,
+    "duty_high": 0.5371853546910754,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": false,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": false
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.06347979626154196,
+    "worst": 0.20233307244317128,
+    "yaw": 0.4351791001339714,
+    "passed": false
+   },
+   "passed": false,
+   "reason": "turning is off on the original model; turning is off in the browser engine"
+  },
+  "taro_robot": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 8,
+   "mass": 2.68,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.051402335277050334,
+    "worst": 0.12272819006217466,
+    "yaw": null,
+    "slip": 0.021750635095604178,
+    "duty_low": 0.5411899313501145,
+    "duty_high": 0.5434782608695652,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.05267196403274772,
+    "worst": 0.12314144525767116,
+    "yaw": null,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "tot_robot": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 12,
+   "mass": 1.82,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.04981291914285357,
+    "worst": 0.11631040285285105,
+    "yaw": 0.016343992235015384,
+    "slip": 0.028586397512044653,
+    "duty_low": 0.5652173913043478,
+    "duty_high": 0.5720823798627002,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.04191945080739408,
+    "worst": 0.10759229956327643,
+    "yaw": 0.012063413810455744,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "zero_robot": {
+   "kind": "biped",
+   "policy": "biped",
+   "joints": 8,
+   "mass": 0.92,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.045041915725657175,
+    "worst": 0.11708094421969582,
+    "yaw": null,
+    "slip": 0.031099103263457956,
+    "duty_low": 0.5537757437070938,
+    "duty_high": 0.55720823798627,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.04996566749118632,
+    "worst": 0.12716290255783916,
+    "yaw": null,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "jrob1_robot": {
+   "kind": "quadruped",
+   "policy": "quad_sprawl1",
+   "joints": 12,
+   "mass": 32.04,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.08935401290577939,
+    "worst": 0.15512787535951572,
+    "yaw": 0.18180675339786587,
+    "slip": 0.129308352930812,
+    "duty_low": 0.45080091533180777,
+    "duty_high": 0.48398169336384445,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.09049149138238949,
+    "worst": 0.14792971991376028,
+    "yaw": 0.1880590450678306,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "tama_robot": {
+   "kind": "quadruped",
+   "policy": "quad_sprawl1",
+   "joints": 12,
+   "mass": 2.23,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.141765624622016,
+    "worst": 0.21975724550301767,
+    "yaw": 0.21845874636320842,
+    "slip": 0.1460572613723332,
+    "duty_low": 0.4439359267734554,
+    "duty_high": 0.5102974828375286,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.1429334198222708,
+    "worst": 0.25491408863549647,
+    "yaw": 0.21866083058822045,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "tamaii_robot": {
+   "kind": "quadruped",
+   "policy": "quad_tamaii",
+   "joints": 12,
+   "mass": 2.29,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.0573555308786028,
+    "worst": 0.1457592855022881,
+    "yaw": 0.03243579747557203,
+    "slip": 0.18691097716445404,
+    "duty_low": 0.43135011441647597,
+    "duty_high": 0.5709382151029749,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.06284101168721301,
+    "worst": 0.14762366519797762,
+    "yaw": 0.03254955348119168,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "kxrl4c3": {
+   "kind": "quadruped",
+   "policy": "quad_sprawl1",
+   "joints": 12,
+   "mass": 1.87,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.10954369376805775,
+    "worst": 0.154028274508705,
+    "yaw": 0.18640489413951572,
+    "slip": 0.08750329001898621,
+    "duty_low": 0.4073226544622426,
+    "duty_high": 0.6098398169336385,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.11395939774202178,
+    "worst": 0.16089198228404902,
+    "yaw": 0.18944455654618136,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "kxrl4l3a3": {
+   "kind": "quadruped",
+   "policy": "quad_sprawl1",
+   "joints": 12,
+   "mass": 0.88,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.10397448697668514,
+    "worst": 0.1841084952513649,
+    "yaw": 0.1929076910354771,
+    "slip": 0.07723395428310054,
+    "duty_low": 0.35469107551487417,
+    "duty_high": 0.6075514874141876,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.10507518093898928,
+    "worst": 0.20252159527435284,
+    "yaw": 0.21382723161928116,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "kxrl4b1": {
+   "kind": "quadruped",
+   "policy": "quad_base2",
+   "joints": 8,
+   "mass": 1.37,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.11457209655036894,
+    "worst": 0.2687436217873509,
+    "yaw": 0.12492477965209968,
+    "slip": 0.21322774608312697,
+    "duty_low": 0.41418764302059496,
+    "duty_high": 0.5583524027459954,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.11061445396534918,
+    "worst": 0.26752084623097405,
+    "yaw": 0.12967238698659572,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "kxrl4b2sn": {
+   "kind": "quadruped",
+   "policy": "quad_kxrl4b2sn",
+   "joints": 8,
+   "mass": 1.28,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.06245810510116461,
+    "worst": 0.14473469881631948,
+    "yaw": 0.04807513098676551,
+    "slip": 0.1611841399086231,
+    "duty_low": 0.39816933638443935,
+    "duty_high": 0.6098398169336385,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.06301564401005376,
+    "worst": 0.1366721200414131,
+    "yaw": 0.03700170024765599,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "kxrl4b4": {
+   "kind": "quadruped",
+   "policy": "quad_base2",
+   "joints": 8,
+   "mass": 1.17,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.09895861969448642,
+    "worst": 0.18949301989190126,
+    "yaw": 0.06989094629649832,
+    "slip": 0.2416202908169087,
+    "duty_low": 0.4805491990846682,
+    "duty_high": 0.5251716247139588,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.08943693501518556,
+    "worst": 0.16715016322513945,
+    "yaw": 0.07493327233691213,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "kxrl4c": {
+   "kind": "quadruped",
+   "policy": "quad_kxrl4c",
+   "joints": 8,
+   "mass": 2.17,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.06137598554119585,
+    "worst": 0.10903958850016468,
+    "yaw": 0.12549995322868407,
+    "slip": 0.18750297779183017,
+    "duty_low": 0.45308924485125857,
+    "duty_high": 0.5320366132723111,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.05711332357331983,
+    "worst": 0.10145359086125191,
+    "yaw": 0.04032506235195877,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "kxrl4d": {
+   "kind": "quadruped",
+   "policy": "quad_base2",
+   "joints": 8,
+   "mass": 1.15,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.07716363092453556,
+    "worst": 0.17054576548131073,
+    "yaw": 0.08921865067847318,
+    "slip": 0.2444809750932071,
+    "duty_low": 0.4839816933638444,
+    "duty_high": 0.5263157894736842,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.07498649945043277,
+    "worst": 0.16897378710388555,
+    "yaw": 0.10109718862449442,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "kxrl6": {
+   "kind": "quadruped",
+   "policy": "quad_sprawl1",
+   "joints": 12,
+   "mass": 1.03,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.08209717819007696,
+    "worst": 0.15488414631586295,
+    "yaw": 0.04949840506475506,
+    "slip": 0.05332927828299471,
+    "duty_low": 0.448512585812357,
+    "duty_high": 0.5354691075514875,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.08434240555236357,
+    "worst": 0.15824268356954344,
+    "yaw": 0.0446095523356968,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "kxrl4t": {
+   "kind": "quadruped",
+   "policy": "quad_kxrl4t",
+   "joints": 8,
+   "mass": 0.62,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.08126550450857634,
+    "worst": 0.2648126478784706,
+    "yaw": 0.3418121577604769,
+    "slip": 0.23353300759760315,
+    "duty_low": 0.5045766590389016,
+    "duty_high": 0.6681922196796339,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.08207771101947622,
+    "worst": 0.2577777601452616,
+    "yaw": 0.33847008604567635,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "kxrl4c2": {
+   "kind": "quadruped",
+   "policy": "quad_kxrl4c2",
+   "joints": 8,
+   "mass": 1.65,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.09415412694354353,
+    "worst": 0.18197199232663666,
+    "yaw": 0.3313767166954685,
+    "slip": 0.23702187780931697,
+    "duty_low": 0.4073226544622426,
+    "duty_high": 0.7494279176201373,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.11668914752284583,
+    "worst": 0.19335244511093622,
+    "yaw": 0.3277300835141215,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  },
+  "kxrkamakiri": {
+   "kind": "quadruped",
+   "policy": "quad_kxrkamakiri",
+   "joints": 8,
+   "mass": 1.73,
+   "mjcf": {
+    "falls": 0,
+    "error": 0.11457669445983326,
+    "worst": 0.21558902374102373,
+    "yaw": 0.34448155352262155,
+    "slip": 0.14931589221371616,
+    "duty_low": 0.5125858123569794,
+    "duty_high": 0.658466819221968,
+    "checks": {
+     "falls": true,
+     "error": true,
+     "worst": true,
+     "yaw": true,
+     "slip": true,
+     "duty_low": true,
+     "duty_high": true
+    },
+    "passed": true
+   },
+   "wasm": {
+    "falls": 0,
+    "error": 0.13759782853971358,
+    "worst": 0.273802486596592,
+    "yaw": 0.32400825693493335,
+    "passed": true
+   },
+   "passed": true,
+   "reason": ""
+  }
+ }
+}
