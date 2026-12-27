@@ -2434,32 +2434,32 @@
    "mass": 34,
    "mjcf": {
     "falls": 0,
-    "error": 0.0619061477554501,
-    "worst": 0.19396781184982798,
-    "yaw": 0.43705066982920476,
-    "slip": 0.039023931699796885,
-    "duty_low": 0.5354691075514875,
-    "duty_high": 0.5371853546910754,
+    "error": 0.061589899379921126,
+    "worst": 0.1929779714133872,
+    "yaw": 0.24867004464801978,
+    "slip": 0.03922397990339767,
+    "duty_low": 0.5337528604118993,
+    "duty_high": 0.5397597254004577,
     "checks": {
      "falls": true,
      "error": true,
      "worst": true,
-     "yaw": false,
+     "yaw": true,
      "slip": true,
      "duty_low": true,
      "duty_high": true
     },
-    "passed": false
+    "passed": true
    },
    "wasm": {
     "falls": 0,
-    "error": 0.06347979626154196,
+    "error": 0.06293837888952047,
     "worst": 0.20233307244317128,
-    "yaw": 0.4351791001339714,
-    "passed": false
+    "yaw": 0.2419840764833008,
+    "passed": true
    },
-   "passed": false,
-   "reason": "turning is off on the original model; turning is off in the browser engine"
+   "passed": true,
+   "reason": ""
   },
   "taro_robot": {
    "kind": "biped",
