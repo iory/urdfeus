@@ -13,6 +13,14 @@ A Python library for converting between URDF and EusLisp, in both directions.
 
 Every jskeus model (robots, objects and scenes) converted with `eus2urdf` can be browsed, posed and downloaded in the browser → **<https://iory.github.io/urdfeus/>**
 
+## Walk the robots in the browser
+
+[![Twelve of the gallery robots walking in MuJoCo](https://raw.githubusercontent.com/iory/urdfeus/main/docs/walking-robots.webp)](https://iory.github.io/urdfeus/walk/)
+
+Drive 84 legged robots from the gallery (bipeds, quadrupeds and a hexapod) forward, sideways and around, on a computer or a phone → **<https://iory.github.io/urdfeus/walk/>**
+
+They walk in simulation only: MuJoCo runs in the browser as WebAssembly, and learned policies drive the joints. The clip shows twelve of them in real time.
+
 ## Convert in the browser (no installation)
 
 Convert your own models on the spot → **<https://iory.github.io/urdfeus/convert/>**

@@ -15,6 +15,14 @@ URDF ⇄ EusLisp を相互変換するPythonライブラリ
 
 `eus2urdf`で変換したjskeusの全モデル（ロボット・物体・シーン）をブラウザで閲覧・操作・ダウンロードできます → **<https://iory.github.io/urdfeus/>**
 
+## ブラウザで歩かせる
+
+[![MuJoCoの中で歩く12機](docs/walking-robots.webp)](https://iory.github.io/urdfeus/walk/)
+
+ギャラリーにある脚ロボット84機（二脚・四脚・六脚）を、パソコンやスマートフォンから前後左右と旋回で動かせます → **<https://iory.github.io/urdfeus/walk/>**
+
+歩くのはシミュレーションの中だけです。ブラウザ内のMuJoCo（WebAssembly）で、学習した方策が関節を動かします。動画はそのうちの12機で、実時間です。
+
 ## ブラウザで変換する（インストール不要）
 
 手元のモデルをその場で相互変換できます → **<https://iory.github.io/urdfeus/convert/>**
