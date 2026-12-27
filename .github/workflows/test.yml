@@ -87,6 +87,50 @@ jobs:
         pip install pytest hacking
     - name: Install urdfeus
       run: pip install --no-cache-dir .[all]
+    # The tests convert robot models that scikit-robot downloads from GitHub,
+    # and GitHub now and then answers 503. Keep the models in the Actions
+    # cache. scikit-robot pins each model by checksum, so its version is the
+    # key, and there are no restore-keys: an older release's models must not be
+    # picked up by a newer one.
+    - name: Locate the robot model cache
+      id: models
+      run: |
+        python - <<'LOCATE' >> "$GITHUB_OUTPUT"
+        from importlib.metadata import version
+
+        from skrobot.data import get_cache_dir
+
+        print(f"dir={get_cache_dir()}")
+        print(f"key=skrobot-models-{version('scikit-robot')}")
+        LOCATE
+    - name: Restore the robot models
+      id: restore-models
+      uses: actions/cache/restore@v4
+      with:
+        path: ${{ steps.models.outputs.dir }}
+        key: ${{ steps.models.outputs.key }}
+    - name: Download the robot models
+      if: steps.restore-models.outputs.cache-hit != 'true'
+      # Retry a few times, then fail: without the models there is nothing to test.
+      run: |
+        for delay in 10 30 60 none; do
+          if python -c "from skrobot.data import fetch_urdfpath, pr2_urdfpath; fetch_urdfpath(); pr2_urdfpath()"; then
+            exit 0
+          fi
+          if [ "$delay" != none ]; then
+            echo "Download failed; retrying in ${delay} s"
+            sleep "$delay"
+          fi
+        done
+        echo "::error::Could not download the robot models"
+        exit 1
+    # Save before the tests run, so that nothing they write ends up in the cache.
+    - name: Save the robot models
+      if: steps.restore-models.outputs.cache-hit != 'true'
+      uses: actions/cache/save@v4
+      with:
+        path: ${{ steps.models.outputs.dir }}
+        key: ${{ steps.models.outputs.key }}
     - name: Run Pytest
       run: |
         # Set up virtual display for headless testing

@@ -1,4 +1,3 @@
-import os
 import os.path as osp
 import shutil
 import subprocess
@@ -39,9 +38,13 @@ class TestConsoleScripts(unittest.TestCase):
 
     @classmethod
     def setUpClass(cls):
+        # The tests write next to the URDF, so give them a copy: the shared
+        # model cache stays clean and the model is not downloaded again.
         cls.tmp_output = tempfile.TemporaryDirectory()
-        os.environ["SKROBOT_CACHE_DIR"] = cls.tmp_output.name
-        cls.urdfpath = fetch_urdfpath()
+        cached = fetch_urdfpath()
+        package = osp.join(cls.tmp_output.name, osp.basename(osp.dirname(cached)))
+        shutil.copytree(osp.dirname(cached), package)
+        cls.urdfpath = osp.join(package, osp.basename(cached))
 
     def test_mesh2eus(self):
         target_mesh = osp.join(osp.dirname(self.urdfpath), "meshes", "base_link.dae")
